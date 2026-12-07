@@ -86,6 +86,10 @@ Log lines on the Runner and the Server are labelled `[network #1063 / vpc]`, whe
 - The organization roles `StackCreator`, `StackContributor`, `StackReader` and `StackMetadataReader` are named `NamespaceCreator`, `NamespaceContributor`, `NamespaceReader` and `NamespaceMetadataReader`. Existing assignments keep working under the old names.
 - A hold on a Namespace now covers the Namespaces below it.
 
+### Licences
+
+A licence no longer decides which features you have. Single sign-on, the bot check on sign-in, Agents and Missions, Integrations, and the Azure secret store, message bus and email provider all work on every tier, with or without a licence. A licence sets the number of Modules you may have, and nothing else. There is nothing to do.
+
 ### Outputs
 
 A Stack kept its Outputs inside it. Each top-level Namespace made from a Stack is set up to do the same: it withholds every Output from outside and exempts itself and the Namespaces below it. Nothing changes unless you change those two settings.

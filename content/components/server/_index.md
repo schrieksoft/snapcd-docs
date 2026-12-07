@@ -83,15 +83,15 @@ Self-Hosted Snap CD is distributed under the [Snap CD Source-Available License](
 
 ### Tiers
 
-The Self-Hosted Server runs in one of three modes, gated by a license token:
+The Self-Hosted Server runs in one of three tiers, set by a license token. Every tier has every feature. A tier limits one thing: the number of [Modules]({{< relref "resources/stack-namespace-module#module" >}}).
 
-| Tier | License token | Notes |
-|------|---------------|-------|
-| **Community** | None | Free. A complete, supported configuration that you can run in production; it is not crippleware. Higher quotas and some features (SSO, bot protection) are reserved for higher tiers |
-| **Community Plus** | Free | Same feature set as Community, raised quotas. Claim a free token by registering an organization on [snapcd.io](https://snapcd.io) |
-| **Paid** | Subscription | Higher quotas still, plus additional features (SSO providers, the [Agent]({{< relref "components/agent" >}}) and Missions). Subscriptions managed on [snapcd.io](https://snapcd.io) |
+| Tier | License token | Module limit |
+|------|---------------|--------------|
+| **Community** | None | 10 |
+| **Community Plus** | Free. Claim a token by registering an organization on [snapcd.io](https://snapcd.io) | 20 |
+| **Paid** | Subscription, managed on [snapcd.io](https://snapcd.io) | Set by the subscription |
 
-For the current tier comparison and quotas, see the [Pricing page](https://snapcd.io/Pricing).
+For the current limits and prices, see the [Pricing page](https://snapcd.io/Pricing).
 
 ### Obtaining a license
 

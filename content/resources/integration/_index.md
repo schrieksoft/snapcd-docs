@@ -7,7 +7,7 @@ sidebar:
 
 ## Overview
 
-An **Integration** sends SnapCd events — job lifecycle transitions and [Mission]({{< relref "resources/mission" >}}) milestones — to an external system. **Slack** is the first supported type; chat / alerting / ticketing sinks follow. Integrations are an Enterprise-tier feature.
+An **Integration** sends SnapCd events — job lifecycle transitions and [Mission]({{< relref "resources/mission" >}}) milestones — to an external system. **Slack** is the first supported type; chat / alerting / ticketing sinks follow.
 
 Whether a given event reaches a given integration is decided by a **supply ∩ demand** model (the same shape used for Agents and Missions):
 
