@@ -106,7 +106,7 @@ In snapcd-deployment-azure:
 4. In the bootstrap Dashboard, approve the job of each Module. The cluster takes 15 to 20 minutes.
 5. Open the URL in the `url` output of `snapcd_server_app`.
 6. Sign in as `admin@preseeded.io`. The password is in the secret `snapcd-server-admin-password`, in the Server Key Vault.
-7. On the License page, apply a licence. The Agent needs an Enterprise licence.
+7. On the License page, apply a licence.
 
 ### 3. Prepare your machine for the Azure Snap CD
 

@@ -15,7 +15,7 @@ The Agent is provider-agnostic: it ships no AI SDK and holds no AI provider keys
 
 ## Edition Availability
 
-The Agent is an **Enterprise**-tier feature. The corresponding management surfaces (the `/Agents` page, the Mission resources, the `/agenthub` connection) are gated by the `Autonomous Agent` license entitlement and are hidden on Community and Cloud-Free tiers.
+The Agent is available on every tier.
 
 ## Prerequisite Server Resources
 

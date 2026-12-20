@@ -7,7 +7,7 @@ sidebar:
 
 ## Overview
 
-An **Agent** is a resource that defines a target for [Mission]({{< relref "resources/mission" >}}) execution. One or more **Agent Instances** connect to an **Agent** to receive event-triggered missions and run AI-driven work in response. Agents are an Enterprise-tier feature.
+An **Agent** is a resource that defines a target for [Mission]({{< relref "resources/mission" >}}) execution. One or more **Agent Instances** connect to an **Agent** to receive event-triggered missions and run AI-driven work in response.
 
 ## Agent
 
@@ -56,4 +56,4 @@ Grant the Service Principal only the operational permissions the configured Miss
 
 ## Edition Availability
 
-Agents are available on the **Enterprise** tier only. You can manage Agents from the Dashboard, the Web API, or the Terraform provider once your organization's license includes the Autonomous Agent feature.
+Agents are available on every tier. You can manage them from the Dashboard, the Web API, or the Terraform provider.

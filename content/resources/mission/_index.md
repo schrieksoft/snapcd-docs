@@ -60,4 +60,4 @@ You can run multiple Sidecars per Agent — for example a Claude-based Sidecar f
 
 ## Edition Availability
 
-Missions are available on the **Enterprise** tier only and require a configured **Agent**.
+Missions are available on every tier and require a configured **Agent**.
